@@ -15,74 +15,48 @@
       <p>Organize your work. Achieve your goals.</p>
     </div>
 
-    <form class="add-task-form">
-      <input type="text" placeholder="Enter a new task">
-      <select>
-        <option>Low</option>
-        <option selected>Medium</option>
-        <option>High</option>
+    <form class="add-task-form" id="addTaskForm">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter a new task"
+        required
+      >
+
+      <select id="priorityInput">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
       </select>
-      <button type="button">+ Add Task</button>
+
+      <button type="submit">+ Add Task</button>
     </form>
   </header>
 
-  <main class="board">
+  <main class="board" id="board">
 
-    <section class="column">
+    <section class="column" data-status="todo">
       <div class="column-header">
         <h2>To Do</h2>
-        <span class="count">3</span>
+        <span class="count" id="todoCount">0</span>
       </div>
-
-      <article class="task-card">
-        <h3>Design homepage</h3>
-        <span class="priority high">High</span>
-        <p>Due: Dec 22, 2026</p>
-      </article>
-
-      <article class="task-card">
-        <h3>Research competitors</h3>
-        <span class="priority medium">Medium</span>
-        <p>Due: Dec 24, 2026</p>
-      </article>
-
-      <article class="task-card">
-        <h3>Create wireframes</h3>
-        <span class="priority low">Low</span>
-        <p>Due: Dec 26, 2026</p>
-      </article>
+      <div class="task-list" id="todoTasks"></div>
     </section>
 
-    <section class="column">
+    <section class="column" data-status="doing">
       <div class="column-header">
         <h2>In Progress</h2>
-        <span class="count">2</span>
+        <span class="count" id="doingCount">0</span>
       </div>
-
-      <article class="task-card">
-        <h3>Develop login page</h3>
-        <span class="priority high">High</span>
-        <p>Due: Dec 23, 2026</p>
-      </article>
-
-      <article class="task-card">
-        <h3>Build navigation bar</h3>
-        <span class="priority medium">Medium</span>
-        <p>Due: Dec 25, 2026</p>
-      </article>
+      <div class="task-list" id="doingTasks"></div>
     </section>
 
-    <section class="column">
+    <section class="column" data-status="done">
       <div class="column-header">
         <h2>Done</h2>
-        <span class="count">1</span>
+        <span class="count" id="doneCount">0</span>
       </div>
-
-      <article class="task-card">
-        <h3>Setup project folder</h3>
-        <span class="priority low">Low</span>
-        <p>Due: Dec 19, 2026</p>
-      </article>
+      <div class="task-list" id="doneTasks"></div>
     </section>
 
   </main>

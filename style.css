@@ -59,10 +59,13 @@ input, select, button {
 }
 
 button {
+  cursor: pointer;
+}
+
+.add-task-form button {
   background: var(--primary);
   color: white;
   border: none;
-  cursor: pointer;
 }
 
 .board {
@@ -136,6 +139,30 @@ button {
 .task-card p {
   font-size: 12px;
   color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.task-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.task-actions button {
+  border: none;
+  padding: 7px 9px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.move-btn {
+  background: #e7eaff;
+  color: #4055c5;
+}
+
+.delete-btn {
+  background: #ffe5e5;
+  color: #c52f2f;
 }
 
 @media (max-width: 700px) {
