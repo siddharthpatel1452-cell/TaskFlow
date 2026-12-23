@@ -110,6 +110,7 @@ button {
 .task-card h3 {
   font-size: 15px;
   margin-bottom: 13px;
+  overflow-wrap: anywhere;
 }
 
 .priority {
@@ -163,6 +164,56 @@ button {
 .delete-btn {
   background: #ffe5e5;
   color: #c52f2f;
+}
+
+.toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.toolbar input {
+  flex: 1;
+  min-width: 200px;
+  background: white;
+}
+
+.import-btn,
+#importTasksBtn {
+  background: #20283a;
+  color: white;
+  border: none;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.status-message {
+  min-height: 22px;
+  margin-bottom: 14px;
+  font-size: 13px;
+}
+
+.status-message.success {
+  color: #21864d;
+}
+
+.status-message.error {
+  color: #c52f2f;
+}
+
+.status-message.info {
+  color: #5367df;
+}
+
+.empty-message {
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+  padding: 24px 8px;
 }
 
 @media (max-width: 700px) {

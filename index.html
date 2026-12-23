@@ -8,20 +8,15 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <header class="header">
-    <div>
+    <div class="brand">
       <h1>TaskFlow</h1>
       <p>Organize your work. Achieve your goals.</p>
     </div>
 
     <form class="add-task-form" id="addTaskForm">
-      <input
-        type="text"
-        id="taskInput"
-        placeholder="Enter a new task"
-        required
-      >
+      <input type="text" id="taskInput"
+        placeholder="Enter a new task" required>
 
       <select id="priorityInput">
         <option value="low">Low</option>
@@ -33,32 +28,43 @@
     </form>
   </header>
 
-  <main class="board" id="board">
+  <main>
+    <section class="toolbar">
+      <input type="search" id="searchInput"
+        placeholder="Search tasks by title...">
 
-    <section class="column" data-status="todo">
-      <div class="column-header">
-        <h2>To Do</h2>
-        <span class="count" id="todoCount">0</span>
-      </div>
-      <div class="task-list" id="todoTasks"></div>
+      <button type="button" id="importTasksBtn">
+        Import sample tasks
+      </button>
     </section>
 
-    <section class="column" data-status="doing">
-      <div class="column-header">
-        <h2>In Progress</h2>
-        <span class="count" id="doingCount">0</span>
-      </div>
-      <div class="task-list" id="doingTasks"></div>
-    </section>
+    <p id="statusMessage" class="status-message"></p>
 
-    <section class="column" data-status="done">
-      <div class="column-header">
-        <h2>Done</h2>
-        <span class="count" id="doneCount">0</span>
-      </div>
-      <div class="task-list" id="doneTasks"></div>
-    </section>
+    <div class="board" id="board">
+      <section class="column" data-status="todo">
+        <div class="column-header">
+          <h2>To Do</h2>
+          <span class="count" id="todoCount">0</span>
+        </div>
+        <div class="task-list" id="todoTasks"></div>
+      </section>
 
+      <section class="column" data-status="doing">
+        <div class="column-header">
+          <h2>In Progress</h2>
+          <span class="count" id="doingCount">0</span>
+        </div>
+        <div class="task-list" id="doingTasks"></div>
+      </section>
+
+      <section class="column" data-status="done">
+        <div class="column-header">
+          <h2>Done</h2>
+          <span class="count" id="doneCount">0</span>
+        </div>
+        <div class="task-list" id="doneTasks"></div>
+      </section>
+    </div>
   </main>
 
   <script src="script.js"></script>
